@@ -1,0 +1,238 @@
+/* =============================
+   CONFIGURAÇÃO GLOBAL
+============================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  overflow-x: hidden; /* impede scroll lateral */
+  overflow-y: hidden; /* impede scroll vertical */
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+@media (max-width: 992px) {
+    html, body {
+        height: auto;
+        overflow-y: auto;   /* ativa scroll vertical */
+        overflow-x: hidden; /* evita scroll lateral */
+    }
+}
+/* =============================
+   CABEÇALHO (NAVBAR)
+============================= */
+/* Cabeçalho igual ao do ACERVO */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 90px;
+    background-color: #fff;
+    padding: 0 60px;
+    border-bottom: 8px solid #000;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.logo img {
+    height: 70px;
+}
+
+.logo-text .titulo {
+    font-weight: bold;
+    font-size: 1.25em;
+    margin: 0;
+    color: #000;
+}
+
+.logo-text .subtitulo {
+    font-size: 1em;
+    margin: 0;
+    color: #000;
+}
+
+.nav-links a {
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.05em;
+    color: #000;
+    background-color: #fff;
+    border: 2px solid #000;
+    padding: 12px 28px;
+    border-radius: 8px;
+    margin-left: 15px;
+    transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+    background-color: #000;
+    color: #fff;
+}
+
+/* =============================
+   HERO SECTION
+============================= */
+.hero-section {
+  height: calc(100vh - 98px);  /* 100vh - altura da navbar */
+  background-image: url("../imagens/placamae.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 40px;
+}
+
+/* =============================
+   CARD DE TEXTO
+============================= */
+.card-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  padding: 50px 60px;
+  max-width: 750px;
+
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(10px);
+  border-radius: 25px;
+
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.7);
+}
+
+.card-text h1 {
+  font-size: 3.4em;
+  font-weight: 900;
+  margin-bottom: 20px;
+  text-shadow: 0 0 20px rgba(0, 0, 0, 0.8);
+}
+
+.card-text p {
+  font-size: 1.25em;
+  line-height: 1.6;
+  max-width: 650px;
+}
+
+/* =============================
+   CARROSSEL AO LADO
+============================= */
+#carouselMuseu {
+  width: 35%;
+  max-width: 380px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(1);
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  width: 12%;
+}
+
+/* =============================
+   RESPONSIVIDADE
+============================= */
+
+/* Tablets */
+@media (max-width: 992px) {
+
+  html, body {
+    overflow-y: auto; /* libera scroll em telas menores */
+  }
+
+  .hero-section {
+    flex-direction: column;
+    height: auto;
+    padding: 30px;
+    gap: 30px;
+  }
+
+  #carouselMuseu {
+    width: 80%;
+  }
+}
+
+/* Celulares até 768px */
+@media (max-width: 768px) {
+
+  .navbar {
+    flex-direction: column;
+    height: auto;
+    padding: 20px;
+    gap: 12px;
+  }
+
+  .logo {
+    justify-content: center;
+  }
+
+  .logo img {
+    height: 55px; /* menor no mobile */
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .hero-section {
+    height: auto;
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .card-text h1 {
+    font-size: 2.4em;
+  }
+
+  .card-text p {
+    font-size: 1.05em;
+  }
+
+  #carouselMuseu {
+    width: 95%;
+  }
+}
+
+/* Celulares pequenos */
+@media (max-width: 480px) {
+
+  .card-text {
+    padding: 20px;
+  }
+
+  .card-text h1 {
+    font-size: 1.9em;
+  }
+
+  .nav-links a {
+    padding: 10px 20px;
+    font-size: 0.9em;
+  }
+}
+
+.card-text,
+.card-text h1,
+.card-text p {
+    color: #ffffff !important;
+    text-shadow: 0 1px 8px rgba(0,0,0,0.9); /* dá contraste, fica mais visível */
+}

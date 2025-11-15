@@ -1,0 +1,201 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+
+    /* FUNDO DA PLACA-MÃE */
+    background-image: url("../imagens/placamae.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* dá o efeito bonito igual o index */
+
+    color: #000;
+}
+
+
+/* Cabeçalho igual ao seu site */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 90px;
+    background-color: #fff;
+    padding: 0 60px;
+    border-bottom: 8px solid #000;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.logo img {
+    height: 70px;
+}
+
+.logo-text .titulo {
+    font-weight: bold;
+    font-size: 1.25em;
+    margin: 0;
+}
+
+.logo-text .subtitulo {
+    font-size: 1em;
+    margin: 0;
+}
+
+/* BOTÕES DO MENU – igual à Home */
+.nav-links a {
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.05em;
+    color: #000;
+    background-color: #fff;
+    border: 2px solid #000;
+    padding: 12px 28px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    margin-left: 15px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    background-color: #000;
+    color: #fff;
+}
+
+
+/* Conteúdo */
+.acervo-container {
+    padding: 40px 20px;
+    background: rgba(255,255,255,0.75);  /* fundo claro transparente */
+    backdrop-filter: blur(6px);          /* Efeito de vidro */
+    border-radius: 20px;
+    margin-top: 40px;
+}
+
+
+.titulo-pagina {
+    text-align: center;
+    font-size: 2.4em;
+    font-weight: 900;
+    margin-bottom: 30px;
+}
+
+/* Cards dos itens */
+.item-card {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    transition: transform .3s;
+}
+
+.item-card:hover {
+    transform: scale(1.05);
+}
+
+.item-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.item-card .card-body {
+    background-color: #fff;
+}
+
+.item-card h5 {
+    font-weight: bold;
+}
+
+.item-card p {
+    color: #333;
+}
+
+/* FORÇA os botões a seguirem seu estilo, ignorando o Bootstrap */
+.nav-links a {
+    background-color: #fff !important;
+    color: #000 !important;
+    border: 2px solid #000 !important;
+}
+
+.nav-links a:hover {
+    background-color: #000 !important;
+    color: #fff !important;
+}
+
+/* Apenas o botão ativo fica escuro */
+.nav-links a.active {
+    background-color: #000 !important;
+    color: #fff !important;
+}
+
+
+/* =========================================== */
+/* MODAL MENOR + IMAGEM MENORES (ADICIONADO) */
+/* =========================================== */
+
+.modal-dialog {
+    max-width: 600px !important; /* deixa o modal menor */
+}
+
+#modalImagem {
+    max-width: 70%;        /* controla largura da imagem */
+    max-height: 300px;     /* controla altura da imagem */
+    display: block;
+    margin: 0 auto 20px;   /* centraliza */
+    object-fit: contain;   /* mantém proporção */
+    border-radius: 12px;   /* deixa bonito */
+}
+
+/* ==============================
+   RESPONSIVIDADE DO HEADER
+================================*/
+@media (max-width: 900px) {
+
+    .navbar {
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .logo {
+        justify-content: center;
+    }
+
+    .nav-links {
+        display: flex;
+        gap: 10px;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .nav-links a {
+        padding: 10px 20px;
+        font-size: 0.95em;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .logo img {
+        height: 55px;
+    }
+
+    .logo-text .titulo {
+        font-size: 1.05em;
+    }
+
+    .logo-text .subtitulo {
+        font-size: 0.9em;
+    }
+
+    .nav-links a {
+        width: 100%;
+        text-align: center;
+        padding: 12px;
+    }
+}

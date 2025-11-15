@@ -1,0 +1,37 @@
+{
+  "pente8mb": {
+    "titulo": "Pente de 8MB RAM Itaúcom (SIMM)",
+    "imagem": "imagens/pente8mb.png",
+    "texto": "Módulo de memória RAM do tipo SIMM (Single In-line Memory Module), fabricado pela Itaucom subsidiária do Banco Itaú nos anos 90 que mais tarde deu origem à Itautec. Este módulo possui latência de 60ns e era utilizado em computadores 486 e Pentium I. Ano aproximado de fabricação: 1996."
+  },
+
+  "compactflash": {
+    "titulo": "Cartão Compact Flash (64 MB)",
+    "imagem": "imagens/compactflash.png",
+    "texto": "Antecessor do cartão SD, muito utilizado em câmeras digitais, PDAs e notebooks. Este modelo de 2001 possui 64 MB de capacidade e utiliza barramento IDE. A taxa de leitura é equivalente a 12x, cerca de 18 Mbps. Podia ser acessado via USB utilizando adaptadores."
+  },
+
+  "sempron2200": {
+    "titulo": "Processador AMD Sempron 2200+",
+    "imagem": "imagens/sempron2200.png",
+    "texto": "Processador de entrada lançado em 2004, equivalente aos Celeron da Intel. Possui clock de 1.5 GHz, 256 KB de cache L2 e arquitetura Thoroughbred. A nomenclatura '2200+' indica desempenho similar a um Celeron de 2.2 GHz. Era destinado a tarefas básicas como navegação e escritório."
+  },
+
+  "athlonxp2100": {
+    "titulo": "Processador AMD Athlon XP 2100+",
+    "imagem": "imagens/athlonxp2100.png",
+    "texto": "Processador socket A (PGA 462), 1.73 GHz, 256 KB de cache L2 e arquitetura Palomino. Lançado em 2002 para competir com o Pentium 4. A nomenclatura '2100+' indica desempenho superior a um Pentium 4 de 2.1 GHz, mesmo com menor frequência."
+  },
+
+  "cacheoffboard": {
+    "titulo": "Pente de Memória Cache Off-board",
+    "imagem": "imagens/cacheoffboard.png",
+    "texto": "Antes do cache ser integrado ao processador, existiam pentes off-board para aumentar a capacidade de cache nos PCs, especialmente em máquinas com Celeron que tinham pouco cache. Utiliza barramento EDO (Extended Data Out), tecnologia introduzida em 1994. Marcação sugere fabricação na semana 21 de 1996."
+  },
+
+  "disquetes720k": {
+    "titulo": "Pacote de Disquetes 3.5\" 720K",
+    "imagem": "imagens/disquetes720k.png",
+    "texto": "Mídia magnética removível amplamente utilizada entre os anos 70 e início dos anos 2000. O disquete de 3.5 polegadas se tornou o padrão mais difundido. Embora obsoleto, ainda é usado em sistemas legados. Possui leitura via drives internos ou leitores externos USB."
+  }
+}
